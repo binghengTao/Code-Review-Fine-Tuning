@@ -1,0 +1,50 @@
+{
+  "codereview_pt": {
+    "file_name": "processed/pt_corpus.jsonl",
+    "columns": {
+      "prompt": "text"
+    }
+  },
+  "codereview_sft": {
+    "file_name": "processed/sft_train.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "from",
+      "content_tag": "value",
+      "user_tag": "human",
+      "assistant_tag": "gpt"
+    }
+  },
+  "codereview_dpo": {
+    "file_name": "processed/dpo_train.jsonl",
+    "ranking": true,
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  },
+  "codereview_orpo": {
+    "file_name": "processed/orpo_train.jsonl",
+    "ranking": true,
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  },
+  "codereview_kto": {
+    "file_name": "processed/kto_train.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output",
+      "kto_tag": "kto_tag"
+    }
+  }
+}

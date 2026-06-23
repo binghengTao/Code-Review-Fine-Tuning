@@ -1,0 +1,65 @@
+wing: codereview_ft
+rooms:
+- name: backend
+  description: Files from backend/
+  keywords:
+  - backend
+  - backend
+- name: documentation
+  description: Files from docs/
+  keywords:
+  - documentation
+  - docs
+- name: eval
+  description: Files from eval/
+  keywords:
+  - eval
+  - eval
+- name: experiments
+  description: Files from experiments/
+  keywords:
+  - experiments
+  - experiments
+- name: finetune
+  description: Files from finetune/
+  keywords:
+  - finetune
+  - finetune
+- name: frontend
+  description: Files from frontend/
+  keywords:
+  - frontend
+  - frontend
+- name: model_server
+  description: Files from model_server/
+  keywords:
+  - model_server
+  - model_server
+- name: notebooks
+  description: Files from notebooks/
+  keywords:
+  - notebooks
+  - notebooks
+- name: scripts
+  description: Files from scripts/
+  keywords:
+  - scripts
+  - scripts
+- name: workspace
+  description: Files from workspace/
+  keywords:
+  - workspace
+  - workspace
+- name: testing
+  description: Files from tests/
+  keywords:
+  - testing
+  - tests
+- name: configuration
+  description: Files from configs/
+  keywords:
+  - configuration
+  - configs
+- name: general
+  description: Files that don't fit other rooms
+  keywords: []

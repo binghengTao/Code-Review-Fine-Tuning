@@ -1,0 +1,44 @@
+### model
+model_name_or_path: Qwen/Qwen2.5-Coder-1.5B-Instruct
+adapter_name_or_path: finetune/outputs/qwen25-coder-1.5b-sft-lora
+trust_remote_code: true
+
+### method
+stage: dpo
+do_train: true
+finetuning_type: lora
+lora_target: all
+quantization_bit: 4
+pref_loss: orpo
+pref_beta: 0.1
+
+### dataset
+dataset_dir: finetune/data
+dataset: codereview_orpo
+template: qwen
+cutoff_len: 1024
+max_samples: 1000
+val_size: 0.1
+overwrite_cache: true
+preprocessing_num_workers: 4
+packing: false
+
+### output
+output_dir: finetune/outputs/qwen25-coder-1.5b-orpo-lora
+logging_steps: 10
+save_steps: 200
+plot_loss: true
+overwrite_output_dir: true
+save_only_model: true
+
+### train
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+learning_rate: 5.0e-5
+num_train_epochs: 1
+lr_scheduler_type: cosine
+warmup_ratio: 0.03
+bf16: false
+fp16: true
+gradient_checkpointing: true
+flash_attn: auto

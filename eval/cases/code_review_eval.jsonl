@@ -1,0 +1,10 @@
+{"id":"py-div-zero","file_path":"app.py","language":"python","content":"def divide(a, b):\n    return a / b\n","expected_types":["bug"],"expected_risk":"medium"}
+{"id":"py-secret","file_path":"config.py","language":"python","content":"API_TOKEN = 'demo-token'\n","expected_types":["security"],"expected_risk":"high"}
+{"id":"py-sql-injection","file_path":"dao.py","language":"python","content":"query = f\"SELECT * FROM users WHERE name = '{name}'\"\ncursor.execute(query)\n","expected_types":["security"],"expected_risk":"high"}
+{"id":"py-broad-except","file_path":"job.py","language":"python","content":"try:\n    run()\nexcept Exception:\n    pass\n","expected_types":["reliability"],"expected_risk":"medium"}
+{"id":"py-shell","file_path":"task.py","language":"python","content":"subprocess.run(cmd, shell=True)\n","expected_types":["security"],"expected_risk":"high"}
+{"id":"py-exec","file_path":"runner.py","language":"python","content":"def run_code(source):\n    exec(source)\n","expected_types":["security"],"expected_risk":"high"}
+{"id":"py-password","file_path":"settings.py","language":"python","content":"password = \"123456\"\n","expected_types":["security"],"expected_risk":"high"}
+{"id":"py-delete-sql","file_path":"cleanup.py","language":"python","content":"sql = \"DELETE FROM sessions WHERE user_id=\" + user_id\ncursor.execute(sql)\n","expected_types":["security"],"expected_risk":"high"}
+{"id":"py-bare-except","file_path":"sync.py","language":"python","content":"try:\n    sync()\nexcept:\n    pass\n","expected_types":["reliability"],"expected_risk":"medium"}
+{"id":"ts-eval","file_path":"actions.ts","language":"typescript","content":"export function runAction(code: string) {\n  return eval(code)\n}\n","expected_types":["security"],"expected_risk":"high"}

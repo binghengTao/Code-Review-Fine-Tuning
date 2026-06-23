@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-cache-files-*/
+.test-tmp/
+.tmp/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Node
+node_modules/
+.npm-cache/
+dist/
+.vite/
+
+# Local configuration and runtime data
+.env
+backend/.env
+frontend/.env.local
+workspace/
+data/runtime/
+models/
+adapters/
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.gguf
+
+# Logs and generated outputs
+logs/
+*.log
+eval/results/
+finetune/outputs/
+finetune/LLaMA-Factory/
+LLaMA-Factory/
+wandb/
+runs/
+checkpoint-*/
+
+# IDE
+.idea/
+.vscode/

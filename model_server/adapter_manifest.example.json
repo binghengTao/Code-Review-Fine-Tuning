@@ -1,0 +1,39 @@
+{
+  "adapters": [
+    {
+      "name": "Qwen2.5-Coder-1.5B-PT-QLoRA",
+      "base_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "adapter_path": "finetune/outputs/qwen25-coder-1.5b-pt-lora",
+      "train_method": "pt",
+      "dataset_size": 420
+    },
+    {
+      "name": "Qwen2.5-Coder-1.5B-SFT-QLoRA",
+      "base_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "adapter_path": "finetune/outputs/qwen25-coder-1.5b-sft-lora",
+      "train_method": "sft",
+      "dataset_size": 420
+    },
+    {
+      "name": "Qwen2.5-Coder-1.5B-DPO-QLoRA",
+      "base_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "adapter_path": "finetune/outputs/qwen25-coder-1.5b-dpo-lora",
+      "train_method": "dpo",
+      "dataset_size": 140
+    },
+    {
+      "name": "Qwen2.5-Coder-1.5B-ORPO-QLoRA",
+      "base_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "adapter_path": "finetune/outputs/qwen25-coder-1.5b-orpo-lora",
+      "train_method": "orpo",
+      "dataset_size": 140
+    },
+    {
+      "name": "Qwen2.5-Coder-1.5B-KTO-QLoRA",
+      "base_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "adapter_path": "finetune/outputs/qwen25-coder-1.5b-kto-lora",
+      "train_method": "kto",
+      "dataset_size": 280
+    }
+  ]
+}

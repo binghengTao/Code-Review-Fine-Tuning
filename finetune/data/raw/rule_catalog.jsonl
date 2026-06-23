@@ -1,0 +1,12 @@
+{"type": "security", "risk": "high", "title": "动态代码执行风险", "description": "代码直接执行外部输入，攻击者可能构造任意表达式触发远程代码执行。", "suggestion": "移除 eval/exec，改为白名单映射或安全解析器。"}
+{"type": "security", "risk": "high", "title": "SQL 注入风险", "description": "SQL 语句通过字符串拼接注入用户输入，可能被篡改查询语义。", "suggestion": "使用参数化查询，并对输入做类型或白名单校验。"}
+{"type": "security", "risk": "high", "title": "硬编码密钥", "description": "密钥写在源码中，容易通过仓库、日志或构建产物泄露。", "suggestion": "改用环境变量或密钥管理服务，并轮换已经暴露的密钥。"}
+{"type": "security", "risk": "high", "title": "命令注入风险", "description": "shell=True 会让外部输入被 shell 解释，可能拼接出非预期命令。", "suggestion": "使用参数列表调用 subprocess，并校验参数白名单。"}
+{"type": "bug", "risk": "medium", "title": "除法缺少零值保护", "description": "除法前没有校验除数，输入为 0 时会触发运行时异常。", "suggestion": "在除法前校验除数，并给出清晰的业务异常。"}
+{"type": "reliability", "risk": "medium", "title": "异常捕获过宽", "description": "捕获所有异常并静默忽略，会隐藏真实生产故障。", "suggestion": "只捕获明确异常类型，至少记录上下文日志并返回可观测状态。"}
+{"type": "security", "risk": "high", "title": "前端 XSS 风险", "description": "页面直接写入用户可控 HTML，可能执行恶意脚本。", "suggestion": "使用文本渲染或可信 sanitizer，不要直接写入 innerHTML。"}
+{"type": "security", "risk": "high", "title": "JavaScript 动态执行风险", "description": "Function/eval 执行外部输入会扩大攻击面。", "suggestion": "改为枚举动作映射，禁止把用户输入当成代码执行。"}
+{"type": "reliability", "risk": "medium", "title": "网络请求缺少超时", "description": "外部请求没有超时控制，可能导致线程或连接长期占用。", "suggestion": "设置超时和失败重试上限，并暴露错误信息。"}
+{"type": "bug", "risk": "medium", "title": "空值未校验", "description": "代码直接访问可能为空的对象字段，容易触发空指针或 KeyError。", "suggestion": "在访问前校验对象存在性，并为缺失字段提供明确错误。"}
+{"type": "security", "risk": "high", "title": "Vue v-html XSS 风险", "description": "v-html 渲染用户内容时会把 HTML 当作可信内容执行。", "suggestion": "改为普通文本插值，或在服务端和前端同时做可信消毒。"}
+{"type": "security", "risk": "high", "title": "Java SQL 注入风险", "description": "Java 查询使用字符串拼接用户输入，可能被注入额外 SQL。", "suggestion": "使用 PreparedStatement 绑定参数。"}
